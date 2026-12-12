@@ -16,3 +16,9 @@ Aplikasi berbasis PHP untuk mengelola data nilai mahasiswa.
 - HTML
 - CSS
 - Git dan GitHub
+## Cara Menjalankan
+1. Install dan jalankan XAMPP.
+2. Simpan folder proyek di `htdocs`.
+3. Aktifkan Apache.
+4. Buka browser.
+5. Akses `http://localhost/uas-nilai-mahasiswa/`.
