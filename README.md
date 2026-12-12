@@ -22,3 +22,8 @@ Aplikasi berbasis PHP untuk mengelola data nilai mahasiswa.
 3. Aktifkan Apache.
 4. Buka browser.
 5. Akses `http://localhost/uas-nilai-mahasiswa/`.
+## Informasi Proyek
+- Bahasa pemrograman: PHP
+- Konsep: Object Oriented Programming (OOP)
+- Penyimpanan data: Session PHP
+- Tujuan: Mempermudah pengelolaan nilai mahasiswa
