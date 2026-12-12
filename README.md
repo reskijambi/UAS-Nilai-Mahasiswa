@@ -27,3 +27,5 @@ Aplikasi berbasis PHP untuk mengelola data nilai mahasiswa.
 - Konsep: Object Oriented Programming (OOP)
 - Penyimpanan data: Session PHP
 - Tujuan: Mempermudah pengelolaan nilai mahasiswa
+## Pengembang
+Proyek ini dibuat untuk memenuhi tugas UAS Pemrograman Web 2.
